@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Fondo galaxia — ejemplo de uso</title>
+<style>
+  body { margin: 0; color: #e8eefc; font-family: Inter, system-ui, sans-serif; }
+  section { min-height: 100vh; display: grid; place-items: center; text-align: center; padding: 0 24px; }
+  h1 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 500; font-size: clamp(42px, 7vw, 96px); line-height: 1.05; margin: 0; }
+  p { opacity: .7; }
+</style>
+
+<!-- 1) Dónde buscar Three.js (CDN jsDelivr) -->
+<script type="importmap">
+  { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.184.0/build/three.module.js" } }
+</script>
+<!-- 2) El fondo -->
+<script type="module" src="./galaxia.js"></script>
+</head>
+<body>
+  <!-- 3) Esto es todo: el fondo se monta solo detrás de la página -->
+  <div data-galaxia data-calidad="alta"></div>
+
+  <section><div><h1>Mientras duermes,<br>el sistema trabaja.</h1><p>Mueve el ratón y haz scroll.</p></div></section>
+  <section><h1>Segunda sección</h1></section>
+  <section><h1>Tercera sección</h1></section>
+</body>
+</html>
